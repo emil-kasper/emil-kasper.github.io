@@ -68,14 +68,22 @@ cv:
 
       - institution: TU Wien (Vienna University of Technology)
         area: Computer Science
-        degree: BSc (Honors)
+        degree: BSc
         location: Vienna, Austria
         start_date: 2022-10
         end_date: 2026-05
         highlights:
-          - Four-year honors degree with a minor in machine learning.
           - Graduated with distinction.
           - Received merit-based scholarships.
+
+      - institution: TU Wien Informatics
+        area: Bachelor with Honors
+        location: Vienna, Austria
+        start_date: 2024-10
+        end_date: 2026-05
+        highlights:
+          - Completed excellence track, adding one year of additional courses ([program website](https://informatics.tuwien.ac.at/bachelor-with-honors/)).
+          - Received a personal letter of recommendation from the Rector of TU Wien as one of the top 5 percent of students.
 
     Research:
       - name: "Asking Your Advisor: Learning When to Consult Stronger Models in Agentic Systems"
@@ -110,15 +118,6 @@ cv:
           - Hedy reached 5,336 meters and broke the sound barrier at Mach 1.1, the highest flight in the Liquid 9 km category and the second highest of the entire competition ([launch video](https://www.youtube.com/watch?v=pc_Dvfo6m0g)).
 
     Programs:
-      - company: TU Wien Informatics
-        position: Bachelor with Honors
-        location: Vienna, Austria
-        start_date: 2024-10
-        end_date: 2026-05
-        highlights:
-          - Selected for the Informatics excellence program, a performance-based honors track comparable to the Anglo-American honors model.
-          - Extends the studies by one year with research-oriented and master's-level courses ([program website](https://informatics.tuwien.ac.at/bachelor-with-honors/)).
-
       - company: European Student Assembly 2026, EUC Voices
         position: Delegate
         location: Strasbourg, France
