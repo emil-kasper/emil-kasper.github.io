@@ -2,7 +2,7 @@
 layout: page
 title: ChessRobo
 description: Teaching an SO-101 robot arm to move chess pieces from natural-language commands (in progress).
-img: # shown inside the project page only, not on the overview card
+img: assets/img/projects/chessrobo.jpg
 importance: 4
 category: engineering
 ---

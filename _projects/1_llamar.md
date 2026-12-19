@@ -2,7 +2,7 @@
 layout: page
 title: Lamarr Rocket at EuRoC 2025
 description: Flight software and ground-station work for the TU Wien Space Team's liquid-fuel rocket at EuRoC 2025.
-img: # add a thumbnail: place an image in assets/img/ and put its path here, e.g. assets/img/lamarr.jpg
+img: assets/img/projects/lamarr.jpg
 importance: 1
 category: engineering
 ---

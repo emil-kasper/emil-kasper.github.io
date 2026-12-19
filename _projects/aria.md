@@ -2,7 +2,7 @@
 layout: page
 title: "ARIA: Learning When to Consult Stronger Models"
 description: A learned controller that decides when an AI agent should ask a stronger model for help. ICLR 2027 submission.
-img: # add a thumbnail: place an image in assets/img/ and put its path here
+img: assets/img/projects/aria.jpg
 importance: 0
 category: research
 ---

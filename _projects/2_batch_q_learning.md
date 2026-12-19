@@ -2,7 +2,7 @@
 layout: page
 title: Q-Learning with Batch Sampling
 description: A theory and experiment study on whether averaging several samples per update speeds up Q-learning.
-img: # add a thumbnail: place an image in assets/img/ and put its path here
+img: assets/img/projects/q_learning.jpg
 importance: 2
 category: research
 ---
