@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Computer Science @ ETH Zurich · Research Fellow @ ETH Zurich.
+subtitle: Computer Science @ ETH Zurich · Reinforcement Learning @ Agile Robots.
 
 profile:
   align: right
@@ -48,7 +48,7 @@ Before that, I completed my Bachelor's at [TU Wien](https://tuwien.ac.at/) in Vi
 
 In parallel, I carried out reinforcement-learning research as an undergraduate researcher in TU Wien's Machine Learning Research Unit under Prof. Clemens Heitzinger, where I studied the convergence and stability of Q-Learning and Speedy Q-Learning. I also worked as a teaching assistant at the Institute for Human-Centered Technology, helped build rockets with the TU Wien Space Team, and was involved in policy-making for digital technologies.
 
-Currently, I am pursuing a Master's in Computer Science at ETH Zurich and working as a Research Fellow at the [IVIA Lab](https://ivia.ch/) on agency delegation and human–AI collaboration in shared-initiative settings. I am also involved in the [TU Wien Robotics Club](https://www.tuwrc.at/), working on RL fine-tuning for VLAs, audio understanding for robots, and world models.
+Currently, I am pursuing a Master's in Computer Science at ETH Zurich and working at [Agile Robots](https://www.agile-robots.com/en/) in Munich, where I research and implement reinforcement learning for the dual-arm Franka FR3 Duo. Before that, I was a Research Fellow at the [IVIA Lab](https://ivia.ch/), working on agency delegation and human–AI collaboration in shared-initiative settings, and I was involved in the [TU Wien Robotics Club](https://www.tuwrc.at/), working on RL fine-tuning for VLAs, audio understanding for robots, and world models.
 
 <h2 class="news-heading" style="margin-top: 2.2rem;">News</h2>
 
